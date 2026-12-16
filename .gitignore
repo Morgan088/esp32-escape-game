@@ -1,0 +1,4 @@
+firmware/.pio/
+firmware/.vscode/
+web/node_modules/
+.DS_Store
